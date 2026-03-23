@@ -1,0 +1,85 @@
+{
+  "name": "MentorProfile",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Email of the mentor"
+    },
+    "full_name": {
+      "type": "string"
+    },
+    "avatar_url": {
+      "type": "string"
+    },
+    "headline": {
+      "type": "string",
+      "description": "e.g. '3x Founder | Ex-Google'"
+    },
+    "bio": {
+      "type": "string"
+    },
+    "expertise": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Areas of expertise"
+    },
+    "industries": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "company": {
+      "type": "string",
+      "description": "Current or most recent company"
+    },
+    "years_experience": {
+      "type": "number"
+    },
+    "session_duration_mins": {
+      "type": "number",
+      "enum": [
+        30,
+        45,
+        60
+      ],
+      "default": 30,
+      "description": "Preferred session length in minutes"
+    },
+    "available_days": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Days available, e.g. ['Monday','Wednesday','Friday']"
+    },
+    "timezone": {
+      "type": "string",
+      "default": "Africa/Lagos"
+    },
+    "max_mentees": {
+      "type": "number",
+      "default": 3
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true
+    },
+    "linkedin_url": {
+      "type": "string"
+    },
+    "twitter_url": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "user_email",
+    "full_name",
+    "headline",
+    "bio",
+    "expertise"
+  ]
+}

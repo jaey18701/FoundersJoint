@@ -1,0 +1,58 @@
+{
+  "name": "MentorshipRequest",
+  "type": "object",
+  "properties": {
+    "mentor_email": {
+      "type": "string"
+    },
+    "mentee_email": {
+      "type": "string"
+    },
+    "mentor_profile_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "accepted",
+        "declined",
+        "completed",
+        "cancelled"
+      ],
+      "default": "pending"
+    },
+    "goals": {
+      "type": "string",
+      "description": "What the mentee hopes to get from the session"
+    },
+    "proposed_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "confirmed_date": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "session_notes": {
+      "type": "string",
+      "description": "Notes added after the session"
+    },
+    "mentee_name": {
+      "type": "string"
+    },
+    "mentee_startup": {
+      "type": "string"
+    },
+    "decline_reason": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "mentor_email",
+    "mentee_email",
+    "mentor_profile_id",
+    "goals",
+    "proposed_date"
+  ]
+}

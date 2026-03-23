@@ -1,0 +1,95 @@
+{
+  "name": "FounderProfile",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string",
+      "description": "Email of the user who owns this profile"
+    },
+    "full_name": {
+      "type": "string",
+      "description": "Founder's full name"
+    },
+    "avatar_url": {
+      "type": "string",
+      "description": "Profile photo URL"
+    },
+    "headline": {
+      "type": "string",
+      "description": "Short tagline, e.g. 'Building the future of fintech'"
+    },
+    "bio": {
+      "type": "string",
+      "description": "Longer bio / about section"
+    },
+    "startup_name": {
+      "type": "string",
+      "description": "Name of the startup"
+    },
+    "startup_description": {
+      "type": "string",
+      "description": "Brief description of the startup"
+    },
+    "industry": {
+      "type": "string",
+      "enum": [
+        "fintech",
+        "healthtech",
+        "edtech",
+        "saas",
+        "ecommerce",
+        "ai_ml",
+        "cleantech",
+        "biotech",
+        "marketplace",
+        "social",
+        "devtools",
+        "hardware",
+        "other"
+      ],
+      "description": "Primary industry"
+    },
+    "funding_stage": {
+      "type": "string",
+      "enum": [
+        "idea",
+        "pre_seed",
+        "seed",
+        "series_a",
+        "series_b",
+        "bootstrapped"
+      ],
+      "description": "Current funding stage"
+    },
+    "location": {
+      "type": "string",
+      "description": "City or region"
+    },
+    "linkedin_url": {
+      "type": "string",
+      "description": "LinkedIn profile URL"
+    },
+    "twitter_url": {
+      "type": "string",
+      "description": "Twitter / X profile URL"
+    },
+    "website_url": {
+      "type": "string",
+      "description": "Personal or startup website"
+    },
+    "looking_for": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "What the founder is looking for, e.g. co-founder, mentor, investor"
+    }
+  },
+  "required": [
+    "full_name",
+    "startup_name",
+    "industry",
+    "funding_stage",
+    "location"
+  ]
+}

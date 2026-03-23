@@ -1,0 +1,61 @@
+{
+  "name": "JobApplication",
+  "type": "object",
+  "properties": {
+    "job_id": {
+      "type": "string"
+    },
+    "job_title": {
+      "type": "string"
+    },
+    "startup_name": {
+      "type": "string"
+    },
+    "poster_email": {
+      "type": "string"
+    },
+    "applicant_email": {
+      "type": "string"
+    },
+    "applicant_name": {
+      "type": "string"
+    },
+    "cover_letter": {
+      "type": "string"
+    },
+    "resume_url": {
+      "type": "string"
+    },
+    "linkedin_url": {
+      "type": "string"
+    },
+    "portfolio_url": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "applied",
+        "reviewing",
+        "shortlisted",
+        "interview",
+        "offered",
+        "rejected"
+      ],
+      "default": "applied"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Internal notes by the recruiter/founder"
+    }
+  },
+  "required": [
+    "job_id",
+    "job_title",
+    "startup_name",
+    "poster_email",
+    "applicant_email",
+    "applicant_name",
+    "cover_letter"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "name": "JobPosting",
+  "type": "object",
+  "properties": {
+    "poster_email": {
+      "type": "string",
+      "description": "Email of the startup founder who posted the job"
+    },
+    "startup_name": {
+      "type": "string"
+    },
+    "startup_logo_url": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "responsibilities": {
+      "type": "string"
+    },
+    "requirements": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string",
+      "description": "e.g. Lagos, Remote, Abuja"
+    },
+    "is_remote": {
+      "type": "boolean",
+      "default": false
+    },
+    "employment_type": {
+      "type": "string",
+      "enum": [
+        "full_time",
+        "part_time",
+        "contract",
+        "internship",
+        "co_founder"
+      ],
+      "default": "full_time"
+    },
+    "industry": {
+      "type": "string"
+    },
+    "function": {
+      "type": "string",
+      "enum": [
+        "engineering",
+        "product",
+        "design",
+        "marketing",
+        "sales",
+        "operations",
+        "finance",
+        "legal",
+        "hr",
+        "data",
+        "other"
+      ]
+    },
+    "experience_level": {
+      "type": "string",
+      "enum": [
+        "entry",
+        "mid",
+        "senior",
+        "lead",
+        "any"
+      ]
+    },
+    "salary_min": {
+      "type": "number"
+    },
+    "salary_max": {
+      "type": "number"
+    },
+    "salary_currency": {
+      "type": "string",
+      "default": "NGN"
+    },
+    "equity_offered": {
+      "type": "boolean",
+      "default": false
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "open",
+        "closed",
+        "paused"
+      ],
+      "default": "open"
+    },
+    "deadline": {
+      "type": "string",
+      "format": "date"
+    },
+    "apply_url": {
+      "type": "string",
+      "description": "Optional external apply link"
+    }
+  },
+  "required": [
+    "poster_email",
+    "startup_name",
+    "title",
+    "description",
+    "location",
+    "employment_type",
+    "function"
+  ]
+}
